@@ -1,5 +1,9 @@
 # Academic Presentation Coach
+Version: **v0.1.0** (candidate knowledge pack)
 
-Initial version: v0.1.0 (candidate knowledge pack). Start with [SKILL.md](SKILL.md). Intended for research talks, academic spoken English, pragmatic phrase selection, slide narration, and Q&A.
+Start with [SKILL.md](SKILL.md). Use [Phrasebank.md](Phrasebank.md) for study and [phrasebank.csv](phrasebank.csv) for retrieval. The pack includes 60 original phrase examples, 14 candidate rules, 10 concepts, and a 24-node knowledge graph. See [validation-report.md](validation-report.md).
 
-The pack uses original examples and paraphrased rules, with bibliographic evidence pointers. Source PDFs, extracts, and protected figures are not distributed. Independent semantic verification and full-book coverage remain incomplete.
+## Online use
+Ask an agent with repository access to read main/SKILL.md and the relevant data files. Example: "Use Academic Presentation Coach to make this research talk sound natural; preserve evidence and technical meaning; explain the selected phrases in Chinese."
+
+Sources are copyrighted; only bibliographic pointers, original examples and paraphrased rules are distributed. No PDFs, bulk extracts or protected figures. This public edition is a re-serialization of the local initial pack, not byte-identical.

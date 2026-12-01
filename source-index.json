@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "title": "English for Presentations at International Conferences",
+      "edition": "3rd ed., 2026",
+      "locator": "Adrian Wallwork, Springer, ISBN 978-3-032-16331-8",
+      "sha256": "7b67910ec5b18e93f286a0cf23931e21ab14dfefdb442a802410a4be9761b0d7",
+      "access": "User-supplied PDF; 319 physical pages; 319 with text",
+      "rights": "Copyrighted; no source redistribution"
+    },
+    {
+      "id": "B",
+      "title": "Study Speaking: A Course in Spoken English for Academic Purposes",
+      "edition": "2nd ed., 2004",
+      "locator": "Anderson, Maclean and Lynch, Cambridge University Press, ISBN 9780521533966",
+      "sha256": "12adaae93c9055ba3daee3717836e8fd3987f8709e2b6ad3c4effea6a43b5eb5",
+      "access": "User-supplied PDF; 228 physical pages; 227 with text",
+      "rights": "Copyrighted; no source redistribution"
+    }
+  ]
+}

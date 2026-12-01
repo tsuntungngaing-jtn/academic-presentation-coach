@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 1–319 (1-based)",
+      "status": "parsed",
+      "notes": "Native text inventory; no full semantic review"
+    },
+    {
+      "source_id": "B",
+      "locator": "PDF pp. 1–228 (1-based)",
+      "status": "parsed",
+      "notes": "Native text inventory; one page without text; no full semantic review"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 75–80 (1-based)",
+      "status": "partial",
+      "notes": "§4.4–4.9: speech style and delivery"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 248–259 (1-based)",
+      "status": "partial",
+      "notes": "§15.1–15.13: results and interpretation"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 261–262 (1-based)",
+      "status": "partial",
+      "notes": "§15.15: cautious interpretation"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 271–272 (1-based)",
+      "status": "partial",
+      "notes": "§16.4–16.6: process orientation"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 282–284 (1-based)",
+      "status": "partial",
+      "notes": "§17.2–17.5: ending"
+    },
+    {
+      "source_id": "A",
+      "locator": "PDF pp. 306–309 (1-based)",
+      "status": "partial",
+      "notes": "Selected Q&A pages"
+    },
+    {
+      "source_id": "B",
+      "locator": "PDF pp. 120–128 (1-based)",
+      "status": "partial",
+      "notes": "Selected seminar pages and signposts/Q&A"
+    },
+    {
+      "source_id": "B",
+      "locator": "PDF pp. 185–200 (1-based)",
+      "status": "partial",
+      "notes": "Selected teacher-guide excerpts"
+    },
+    {
+      "source_id": "B",
+      "locator": "PDF pp. 207 (1-based)",
+      "status": "partial",
+      "notes": "Selected transcript opening; no audio"
+    }
+  ]
+}

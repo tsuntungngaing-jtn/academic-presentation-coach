@@ -1,0 +1,5 @@
+*.pdf
+private-evidence/
+local-library/
+raw-extracts/
+__pycache__/
